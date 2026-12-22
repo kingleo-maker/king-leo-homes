@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Properties - KINGS LEO HOME</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+  body{background:#f4f6fb;color:#0a1a3f;width:100%;overflow-x:hidden;}
+  header{background:#0a1a3f;padding:15px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+  .logo{display:flex;align-items:center;gap:10px;}
+  .logo img{width:50px;height:50px;border-radius:10px;background:white;padding:3px;}
+  .logo h1{color:white;font-size:20px;line-height:1.1;}
+  .logo h1 span{color:#ff7a00;font-size:13px;letter-spacing:2px;}
+  nav.top{display:flex;flex-wrap:wrap;gap:15px;}
+  nav.top a{color:white;text-decoration:none;font-weight:bold;font-size:14px;}
+  nav.top a:hover, nav.top a.active{color:#ff7a00;}
+  .hero{background:#0a1a3f;color:white;text-align:center;padding:50px 5%;}
+  .hero h1{font-size:30px;margin-bottom:8px;}
+  .hero p{color:#ccc;}
+  .wrap{max-width:1100px;margin:0 auto;padding:30px 5%;}
+  .filter{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:25px;}
+  .filter button{background:white;border:2px solid #0a1a3f;color:#0a1a3f;padding:10px 18px;border-radius:25px;font-weight:bold;cursor:pointer;}
+  .filter button.active{background:#ff7a00;border-color:#ff7a00;color:white;}
+  h2{margin:25px 0 15px;font-size:22px;}
+  .cards{display:flex;flex-wrap:wrap;justify-content:center;gap:15px;}
+  .card{background:white;flex:1 1 260px;max-width:350px;border-radius:14px;overflow:hidden;box-shadow:0 4px 10px rgba(0,0,0,0.08);}
+  .card-img{height:210px;width:100%;object-fit:cover;display:block;}
+  .card-body{padding:18px;}
+  .card-body h3{font-size:17px;margin-bottom:5px;}
+  .card-body p{color:#888;font-size:13px;margin-bottom:8px;}
+  .price{color:#ff7a00;font-weight:bold;font-size:18px;margin:8px 0;}
+  .tag{display:inline-block;background:#0a1a3f;color:white;font-size:11px;padding:5px 10px;border-radius:20px;font-weight:bold;}
+  .tag.orange{background:#ff7a00;}
+  .tag.green{background:green;}
+  .btn{display:inline-block;background:#ff7a00;color:white;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:bold;width:100%;text-align:center;margin-top:10px;}
+  .cta{background:#0a1a3f;color:white;text-align:center;padding:30px 20px;border-radius:12px;margin-top:35px;}
+  .cta p{color:#ccc;margin:8px 0 18px;}
+  footer{background:#0a1a3f;color:white;text-align:center;padding:20px 5%;font-size:13px;line-height:1.8;margin-top:30px;}
+  footer a{color:#ff7a00;text-decoration:none;font-weight:bold;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="logo.png" alt="Kings Leo Home Logo">
+    <h1>KINGS 👑 LEO<br><span>HOME</span></h1>
+  </div>
+  <nav class="top">
+    <a href="index.html">Home</a>
+    <a href="properties.html" class="active">Properties</a>
+    <a href="about.html">About</a>
+    <a href="book-inspection.html">Book Inspection</a>
+    <a href="services.html">Services</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>All Properties</h1>
+  <p>Verified houses in GRA, Lekki and Ikoyi. Click Book Inspection to view any house.</p>
+</div>
+
+<div class="wrap">
+  <div class="filter">
+    <button class="active">All</button>
+    <button>GRA</button>
+    <button>Lekki</button>
+    <button>Ikoyi</button>
+    <button>For Sale</button>
+    <button>For Rent</button>
+  </div>
+
+  <h2>📍 Lekki Properties</h2>
+  <div class="cards">
+    <div class="card"><img class="card-img" src="https://gidistay.com/objects/uploads/93a7debd-cdec-4382-97c5-8408c7e31260.jpg" alt="Lekki Duplex"><div class="card-body"><span class="tag">FOR SALE</span><h3>5 Bedroom Detached Duplex</h3><p>📍 Lekki Phase 1, Lekki</p><div class="price">₦280,000,000</div><p>5 Beds • 5 Baths • BQ • Swimming Pool • Fitted Kitchen</p><a href="book-inspection.html" class="btn">Book Inspection</a></div></div>
+
+    <div class="card"><img class="card-img" src="https://images.nigeriapropertycentre.com/properties/images/3801409/06b0ef0c413d97-5-bedroom-luxury-detached-duplex-with-bq-detached-duplexes-for-sale-lekki-lagos.webp" alt="Lekki Luxury Duplex"><div class="card-body"><span class="tag">FOR SALE</span><h3>5 Bedroom Luxury Duplex</h3><p>📍 Orchid Road, Lekki</p><div class="price">₦320,000,000</div><p>5 Beds • 6 Baths • Rooftop Terrace • Smart Home</p><a href="book-inspection.html" class="btn">Book Inspection</a></div></div>
+  </div>
+
+  <h2>📍 Ikoyi Properties</h2>
+  <div class="cards">
+    <div class="card"><img class="card-img" src="https://images.nigeriapropertycentre.com/properties/images/thumbs/3644849/06a906ef8efe98-5-bedroom-detached-duplex-with-bq-detached-duplexes-for-sale-ikoyi-lagos.webp" alt="Ikoyi Duplex"><div class="card-body"><span class="tag">FOR SALE</span><h3>4 Bedroom Terrace Duplex</h3><p>📍 Banana Island, Ikoyi</p><div class="price">₦650,000,000</div><p>4 Beds • 4 Baths • Glass Balcony • Automated Gate</p><a href="book-inspection.html" class="btn">Book Inspection</a></div></div>
+    <div class="card"><img class="card-img" src="https://images.nigeriapropertycentre.com/properties/images/2822761/067ff89263d02a-luxury-house-detached-duplexes-for-sale-ikoyi-lagos.jpg" alt="Ikoyi Luxury House"><div class="card-body"><span class="tag orange">FOR RENT</span><h3>6 Bedroom Luxury House</h3><p>📍 Ikoyi, Lagos</p><div class="price">₦35,000,000 / year</div><p>6 Beds • 6 Baths • 3 Living Rooms • Security</p><a href="book-inspection.html" class="btn">Book Inspection</a></div></div>
+  </div>
+
+  <h2>📍 GRA Properties</h2>
+  <div class="cards">
+    <div class="card"><img class="card-img" src="https://images.nigeriapropertycentre.com/properties/images/thumbs/3538754/06a39aa3368bb6-2-bedroom-apartment-for-sale-gra-phase-1-port-harcourt-rivers.jpeg" alt="GRA Apartment"><div class="card-body"><span class="tag green">FOR SALE</span><h3>2 Bedroom Apartment</h3><p>📍 GRA Phase 1, Port Harcourt</p><div class="price">₦85,000,000</div><p>2 Beds • 3 Baths • Balcony • Parking • C of O</p><a href="book-inspection.html" class="btn">Book Inspection</a></div></div>
+    <div class="card"><img class="card-img" src="https://images.nigeriapropertycentre.com/properties/images/2848516/0681462d1db818-modern-five-5-bedroom-duplex-with-2-sitting-rooms-detached-duplexes-for-sale-port-harcourt-rivers.jpg" alt="GRA Duplex"><div class="card-body"><span class="tag">FOR SALE</span><h3>5 Bedroom Detached Duplex</h3><p>📍 GRA Phase 4, Port Harcourt</p><div class="price">₦220,000,000</div><p>5 Beds • 5 Baths • 2 Sitting Rooms • BQ</p><a href="book-inspection.html" class="btn">Book Inspection</a></div></div>
+  </div>
+
+  <div class="cta">
+    <h3>Can You Not Find What You Are Looking For?</h3>
+    <p>Tell us your budget and location, and we will find it for you.</p>
+    <a href="book-inspection.html" class="btn" style="width:auto;padding:14px 28px;">TELL US WHAT YOU WANT</a>
+  </div>
+</div>
+
+<footer>
+  © 2026 👑 KINGS LEO HOME | GRA • Lekki • Ikoyi<br>
+  Find • Inspect • Buy • Rent<br>
+  📧 <a href="mailto:kingdaleo.dev@gmail.com">kingdaleo.dev@gmail.com</a>
+</footer>
+
+</body>
+</html>

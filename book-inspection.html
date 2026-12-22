@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Inspection - KINGS LEO HOME</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+  body{background:#f4f6fb;color:#0a1a3f;width:100%;overflow-x:hidden;}
+  header{background:#0a1a3f;padding:15px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;}
+  .logo{display:flex;align-items:center;gap:10px;}
+  .logo img{width:50px;height:50px;border-radius:10px;background:white;padding:3px;}
+  .logo h1{color:white;font-size:20px;line-height:1.1;}
+  .logo h1 span{color:#ff7a00;font-size:13px;letter-spacing:2px;}
+  nav.top{display:flex;flex-wrap:wrap;gap:15px;}
+  nav.top a{color:white;text-decoration:none;font-weight:bold;font-size:14px;}
+  nav.top a:hover, nav.top a.active{color:#ff7a00;}
+  .hero{background:#0a1a3f;color:white;text-align:center;padding:50px 5%;}
+  .hero h1{font-size:30px;margin-bottom:8px;}
+  .hero p{color:#ccc;line-height:1.6;}
+  .wrap{max-width:1100px;margin:0 auto;padding:30px 5%;}
+  .steps{display:flex;flex-wrap:wrap;justify-content:center;gap:15px;margin:20px 0 30px;}
+  .step{background:white;flex:1 1 200px;max-width:320px;padding:20px;border-radius:12px;box-shadow:0 4px 10px rgba(0,0,0,0.08);text-align:center;}
+  .step b{font-size:28px;color:#ff7a00;display:block;}
+  .step h3{margin:5px 0;}
+  .step p{color:#666;font-size:14px;line-height:1.6;}
+  .form-box{background:white;max-width:600px;margin:0 auto;padding:28px 22px;border-radius:16px;box-shadow:0 8px 20px rgba(0,0,0,0.1);}
+  .form-box h2{text-align:center;margin-bottom:5px;}
+  .form-box p{text-align:center;color:#666;font-size:14px;margin-bottom:20px;}
+  label{font-size:13px;font-weight:bold;color:#0a1a3f;display:block;margin-top:5px;}
+  input,select,textarea{width:100%;padding:13px;margin:6px 0 14px;border-radius:10px;border:1px solid #ddd;font-size:15px;background:#f9f9f9;}
+  textarea{height:90px;resize:vertical;}
+  .btn{display:block;width:100%;background:#25D366;color:white;border:none;padding:15px;border-radius:12px;font-weight:bold;font-size:16px;cursor:pointer;text-align:center;text-decoration:none;}
+  .btn-blue{background:#0a1a3f;margin-top:10px;}
+  .note{background:#fff3cd;max-width:600px;margin:15px auto;padding:14px;border-radius:12px;font-size:13px;line-height:1.6;text-align:center;}
+  .contact-cards{display:flex;flex-wrap:wrap;justify-content:center;gap:15px;margin-top:25px;}
+  .c-card{background:white;flex:1 1 200px;max-width:320px;padding:20px;border-radius:12px;box-shadow:0 4px 10px rgba(0,0,0,0.08);text-align:center;}
+  .c-card h3{margin-bottom:6px;}
+  .c-card p{color:#666;font-size:14px;line-height:1.6;}
+  .c-card a{color:#ff7a00;font-weight:bold;text-decoration:none;}
+  footer{background:#0a1a3f;color:white;text-align:center;padding:20px 5%;font-size:13px;line-height:1.8;margin-top:30px;}
+  footer a{color:#ff7a00;text-decoration:none;font-weight:bold;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <img src="logo.png" alt="Kings Leo Home Logo">
+    <h1>KINGS 👑 LEO<br><span>HOME</span></h1>
+  </div>
+  <nav class="top">
+    <a href="index.html">Home</a>
+    <a href="properties.html">Properties</a>
+    <a href="about.html">About</a>
+    <a href="book-inspection.html" class="active">Book Inspection</a>
+    <a href="services.html">Services</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Book Free Inspection</h1>
+  <p>Fill in this form. We will call you back and arrange an inspection.<br>No payment until you have seen the house.</p>
+</div>
+
+<div class="wrap">
+  <div class="steps">
+    <div class="step"><b>1</b><h3>Fill The Form</h3><p>Tell us your name, location and budget</p></div>
+    <div class="step"><b>2</b><h3>We Call You</h3><p>We will confirm the date and time for inspection</p></div>
+    <div class="step"><b>3</b><h3>Inspect and Decide</h3><p>Come and view it, check the documents, then pay</p></div>
+  </div>
+
+  <div class="form-box">
+    <h2>I Am Interested</h2>
+    <p>Tell us what you are looking for</p>
+
+    <label>Full Name</label>
+    <input type="text" id="name" placeholder="e.g. John Doe">
+
+    <label>WhatsApp Number</label>
+    <input type="text" id="phone" placeholder="e.g. 0801 234 5678">
+
+    <label>Which Location?</label>
+    <select id="location">
+      <option>GRA - Lagos</option>
+      <option>Lekki - Lagos</option>
+      <option>Ikoyi - Lagos</option>
+      <option>Not Sure Yet - Advise Me</option>
+    </select>
+
+    <label>What Do You Want?</label>
+    <select id="type">
+      <option>House for Sale</option>
+      <option>House for Rent</option>
+      <option>Land for Sale</option>
+      <option>Apartment</option>
+    </select>
+
+    <label>Your Budget</label>
+    <select id="budget">
+      <option>Below ₦5 Million</option>
+      <option>₦5M - ₦20 Million</option>
+      <option>₦20M - ₦100 Million</option>
+      <option>₦100M - ₦300 Million</option>
+      <option>Above ₦300 Million</option>
+    </select>
+
+    <label>Message (Optional)</label>
+    <textarea id="msg" placeholder="e.g. I want a 4 bedroom duplex in Lekki, budget 250M..."></textarea>
+
+    <a href="https://wa.me/2348012345678" onclick="sendWhatsApp()" class="btn">SEND ON WHATSAPP →</a>
+    <a href="mailto:kingdaleo.dev@gmail.com" class="btn btn-blue">SEND BY EMAIL</a>
+    <p style="font-size:12px;color:#888;margin-top:10px;"></p>
+  </div>
+
+  <div class="note">
+    <b>Please Note:</b> Inspection is FREE. We will not ask you for money before you see the house. If anyone asks you for money before inspection, it is a scam. Please report it to us.
+  </div>
+
+  <div class="contact-cards">
+    <div class="c-card"><h3>📞 Call / WhatsApp</h3><p><a href="https://wa.me/2348012345678">Chat With Us Now</a><br>Mon - Sat, 8am - 7pm</p></div>
+    <div class="c-card"><h3>📧 Email</h3><p><a href="mailto:kingdaleo.dev@gmail.com">kingdaleo.dev@gmail.com</a><br>We reply within 24 hours</p></div>
+    <div class="c-card"><h3>📍 Areas</h3><p>GRA • Lekki • Ikoyi<br>Port Harcourt and Lagos</p></div>
+  </div>
+</div>
+
+<footer>
+  © 2026 👑 KINGS LEO HOME | GRA • Lekki • Ikoyi<br>
+  Find • Inspect • Buy • Rent<br>
+  📧 <a href="mailto:kingdaleo.dev@gmail.com">kingdaleo.dev@gmail.com</a>
+</footer>
+
+<script>
+function sendWhatsApp(){
+  var name=document.getElementById('name').value;
+  var phone=document.getElementById('phone').value;
+  var loc=document.getElementById('location').value;
+  var type=document.getElementById('type').value;
+  var budget=document.getElementById('budget').value;
+  var msg=document.getElementById('msg').value;
+  var text="Hello KINGS LEO HOME! I want to book inspection.%0A%0AName: "+name+"%0AMy Number: "+phone+"%0ALocation: "+loc+"%0AWant: "+type+"%0ABudget: "+budget+"%0AMessage: "+msg;
+  window.open("https://wa.me/2348012345678?text="+text,"_blank");
+}
+</script>
+
+</body>
+</html>
